@@ -2,10 +2,10 @@
   "name": "3557ee6d-ff74-49a7-8684-b0c83ce44bed",
   "type": "Microsoft.Authorization/policyDefinitions",
   "properties": {
-    "displayName": "App Configuration stores should should have soft delete enabled of 7 days",
+    "displayName": "App Configuration stores should have the configured soft delete retention period",
     "description": "Deleting a App Configuration store without soft delete enabled permanently deletes all data it contains",
     "metadata": {
-      "version": "1.0.0",
+      "version": "1.0.1",
       "category": "App Configuration"
     },
     "mode": "All",
@@ -24,7 +24,7 @@
         "defaultValue": "Audit"
       },
       "softDeleteValue": {
-        "type": "int",
+        "type": "Integer",
         "metadata": {
           "displayName": "Retention in days",
           "description": "Value to set the Soft Delete retention in days"
